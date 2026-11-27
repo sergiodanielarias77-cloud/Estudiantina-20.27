@@ -1,0 +1,6 @@
+.env
+.env.local
+dist/
+node_modules/
+coordinadores.json
+.DS_Store
