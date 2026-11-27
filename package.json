@@ -1,0 +1,2 @@
+{"name":"estudiantina-2026","version":"1.0.0","private":true,"type":"module","engines":{"node":">=18"},
+ "scripts":{"build":"node build.mjs","start":"node build.mjs && node serve.mjs","crear-usuarios":"node scripts/crear-usuarios.mjs"}}
